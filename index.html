@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Da Praça | Cafeteria no Centro de Florianópolis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,800;1,500&family=Rethink+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--vinho:#4a1119;--parede:#b34a3f;--verde:#1f4a3a;--ouro:#e5b35a;--creme:#f9f1e4;--tx:#2a1a17;--m:22px}
+*{box-sizing:border-box;margin:0}img{display:block;max-width:100%;height:auto}html,body{overflow-x:clip}
+body{font:400 17px/1.55 'Rethink Sans',sans-serif;color:var(--tx);background:var(--creme)}
+h1,h2,h3{font-family:Spectral,serif;font-weight:800;line-height:1.05}
+.bt{display:inline-block;background:var(--ouro);color:var(--vinho);font-weight:700;padding:16px 26px;text-decoration:none;border-radius:4px;border:2px solid var(--vinho);box-shadow:4px 4px 0 var(--vinho)}
+.bt2{background:var(--verde);color:var(--creme);border-color:var(--verde);box-shadow:4px 4px 0 var(--ouro)}
+.toldo{height:26px;background:repeating-linear-gradient(90deg,var(--verde) 0 38px,var(--creme) 38px 76px);border-bottom:4px solid var(--vinho)}
+.hero{background:var(--vinho);color:var(--creme)}
+.hero .pic img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.hero .in{padding:34px var(--m) 52px}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ouro);font-weight:700;margin-bottom:14px}
+.hero h1{font-size:44px;margin-bottom:16px}.hero p{font-size:19px;opacity:.92;margin-bottom:26px}
+.faixa{background:var(--ouro);color:var(--vinho);text-align:center;padding:26px var(--m);border-block:4px solid var(--vinho)}
+.faixa b{font:800 54px/1 Spectral,serif}.faixa span{display:block;font-weight:700;margin-top:6px}
+section{padding:64px var(--m)}
+h2{font-size:36px;margin-bottom:12px}.lead{font-size:18px;margin-bottom:30px;max-width:560px}
+.vit{background:var(--creme)}.card{background:#fff;border:2px solid var(--vinho);box-shadow:7px 7px 0 var(--parede);margin-bottom:38px;overflow:hidden}
+.card .pic img{width:100%;aspect-ratio:4/5;object-fit:cover}.cb{padding:22px}.num{font:800 15px Spectral;color:var(--parede);letter-spacing:.1em}
+.cb h3{font-size:28px;margin:6px 0 8px}.cb p{margin-bottom:20px}
+.casa{background:var(--parede);color:var(--creme)}.casa .eyebrow{color:var(--creme);opacity:.85}.casa img{width:100%;aspect-ratio:3/4;object-fit:cover;border:4px solid var(--creme);margin:26px 0}
+.casa p{font-size:18px;margin-bottom:12px}
+.frase{background:var(--verde);color:var(--creme);text-align:center;padding:84px var(--m)}
+.frase p{font:italic 500 33px/1.25 Spectral,serif;max-width:600px;margin:auto}.frase small{display:block;margin-top:22px;color:var(--ouro);letter-spacing:.14em;text-transform:uppercase;font-weight:700;font-size:13px}
+.galeria .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.gi img{width:100%;aspect-ratio:3/4;object-fit:cover;border:2px solid var(--vinho)}.gi:nth-child(3n+2) img{aspect-ratio:4/5}.gi:nth-child(even){margin-top:26px}
+.depo{background:var(--vinho);color:var(--creme)}.depo h2{color:var(--ouro)}.dep{border-top:2px solid var(--ouro);padding:24px 0}
+.dep blockquote{font:italic 500 21px/1.4 Spectral,serif;margin-bottom:14px}.dep figcaption{font-size:14px;color:var(--ouro);font-weight:700;letter-spacing:.04em}
+.ped{background:var(--creme)}[data-pedido]{background:#fff;border:2px solid var(--vinho);box-shadow:7px 7px 0 var(--verde);padding:24px}
+[data-pedido] fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}[data-pedido] legend{font:800 22px Spectral;margin-bottom:12px}
+[data-pedido] label:has(input[type=checkbox]){display:flex;gap:12px;align-items:center;padding:14px;border:2px solid var(--vinho);border-radius:4px}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--verde);color:var(--creme);border-color:var(--verde)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--ouro);outline-offset:2px}
+[data-pedido] input[type=text]{width:100%;margin:8px 0 18px;padding:14px;border:2px solid var(--vinho);border-radius:4px;font:inherit}
+[data-msg]{background:var(--creme);padding:14px;border-left:5px solid var(--parede);margin-bottom:20px;font-size:15px}
+.duv{background:#f1e4d0}details{border-bottom:2px solid var(--vinho);padding:20px 0}summary{font:800 21px Spectral;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary::after{content:"+";color:var(--parede)}details[open] summary::after{content:"–"}details p{margin-top:12px}
+.fim{background:var(--verde);color:var(--creme)}.fim h2{color:var(--ouro)}.fim ul{list-style:none;padding:0;margin:20px 0 28px}.fim li{display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid rgba(249,241,228,.35);gap:12px}
+.fim address{font-style:normal;font-size:19px;margin-bottom:26px}.fim .bt{background:var(--ouro)}
+footer{background:var(--vinho);color:var(--creme);text-align:center;padding:34px var(--m) 130px;font-size:14px}
+.fixo{position:fixed;inset:auto 14px 14px;z-index:9;transform:translateY(170%);transition:transform .3s;text-align:center}.fixo.on{transform:none}
+@media(min-width:900px){.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:100vh}.hero .pic{order:2}.hero .pic img{height:100%;aspect-ratio:auto}.hero .in{align-self:center;padding:60px}.hero h1{font-size:64px}
+.vit .wrap,.galeria .grid,.casa .wrap,.ped .wrap,.duv .wrap,.fim .wrap{max-width:1000px;margin:auto}.vit .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:38px}.gi img{aspect-ratio:1/1}.galeria .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.fixo{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
+<div class="toldo"></div>
+<header class="hero"><div class="pic" data-abre="0"><img src="img/hero.jpg" alt="Prato executivo com carne, arroz e fritas" width="1200" height="800"></div>
+<div class="in"><p class="eyebrow" data-abre="1">Cafeteria · Centro de Florianópolis</p><h1 data-abre="2">Café, bolo e almoço de verdade, na Felipe Schmidt</h1><p data-abre="3">Cheesecake, prato executivo, cappuccino com pão de queijo e uma vitrine cheia de bolos. Escolha e peça pelo WhatsApp.</p>
+<div data-abre="4"><a data-btn class="bt" href="https://wa.me/5548991290222?text=Oi%2C%20Da%20Pra%C3%A7a%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div></header>
+<div class="faixa"><b>4,8</b><span>nota no Google · 2.874 avaliações</span></div>
+<section class="vit"><div class="wrap"><p class="eyebrow" style="color:var(--parede)">O que tem na casa</p><h2>Escolha o seu</h2><p class="lead">Toque em pedir e a mensagem já vai pronta para o WhatsApp.</p><div class="cards"><article class="card" data-entra="foto"><div class="pic"><img src="img/chee.jpg" alt="Cheesecake de frutas vermelhas" loading="lazy" width="1200" height="1200"></div>
+<div class="cb"><span class="num">01</span><h3>Cheesecake de frutas vermelhas</h3><p>Fatia cremosa com cobertura de frutas vermelhas.</p><a data-btn class="bt bt2" href="https://wa.me/5548991290222?text=Oi%2C%20Da%20Pra%C3%A7a%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20cheesecake%20de%20frutas%20vermelhas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/prato.jpg" alt="Prato executivo" loading="lazy" width="1200" height="1200"></div>
+<div class="cb"><span class="num">02</span><h3>Prato executivo</h3><p>Carne grelhada, arroz, fritas, feijão e salada no mesmo prato.</p><a data-btn class="bt bt2" href="https://wa.me/5548991290222?text=Oi%2C%20Da%20Pra%C3%A7a%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20prato%20executivo.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/capp.jpg" alt="Cappuccino com pão de queijo" loading="lazy" width="1200" height="1200"></div>
+<div class="cb"><span class="num">03</span><h3>Cappuccino com pão de queijo</h3><p>Xícara cheia de espuma e pão de queijo quentinho ao lado.</p><a data-btn class="bt bt2" href="https://wa.me/5548991290222?text=Oi%2C%20Da%20Pra%C3%A7a%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20cappuccino%20com%20p%C3%A3o%20de%20queijo.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/bolos.jpg" alt="Vitrine de bolos" loading="lazy" width="1200" height="1200"></div>
+<div class="cb"><span class="num">04</span><h3>Vitrine de bolos</h3><p>Bolos inteiros e em fatias, com recheios e coberturas de chocolate e frutas.</p><a data-btn class="bt bt2" href="https://wa.me/5548991290222?text=Oi%2C%20Da%20Pra%C3%A7a%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20bolo%20da%20vitrine.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="casa"><div class="wrap"><p class="eyebrow">A casa</p><h2>Fachada vinho, toldo verde e mesas na calçada</h2>
+<div data-entra="foto"><div class="pic"><img src="img/casa.jpg" alt="Fachada da Da Praça com mesas na calçada" loading="lazy" width="1200" height="1200"></div></div>
+<p>Fica na R. Felipe Schmidt, 14, no Centro de Florianópolis. Tem mesa do lado de fora, na calçada, para o café ou o almoço.</p><p>Chegou, é só escolher a mesa.</p></div></section>
+<section class="frase"><p data-palavras>Do café da manhã ao jantar, tem sempre uma mesa e um bolo esperando.</p><small>Da Praça · Florianópolis</small></section>
+<section class="galeria"><div class="wrap"><p class="eyebrow" style="color:var(--parede)">De pertinho</p><h2>Os detalhes</h2><p class="lead">Fotos da casa e do que sai da cozinha.</p><div class="grid"><div class="gi g1"><img src="img/g1.jpg" alt="" loading="lazy" width="1200" height="1200"></div><div class="gi g2"><img src="img/g2.jpg" alt="" loading="lazy" width="1200" height="1200"></div><div class="gi g3"><img src="img/g3.jpg" alt="" loading="lazy" width="1200" height="1200"></div><div class="gi g4"><img src="img/g4.jpg" alt="" loading="lazy" width="1200" height="1200"></div><div class="gi g5"><img src="img/g5.jpg" alt="" loading="lazy" width="1200" height="1200"></div><div class="gi g6"><img src="img/g6.jpg" alt="" loading="lazy" width="1200" height="1200"></div></div></div></section>
+<section class="depo"><div class="wrap"><p class="eyebrow">Quem já foi</p><h2>Quem deu 5 estrelas</h2><figure class="dep"><blockquote>O almoço no Da Praça é muito saboroso e bem servido. O atendimento é bom e a moça do caixa é super educada e solícita. A localização é excelente. Tem vários bolos maravilhosos aqui com diversos salgados. Qualquer refeição feita aqui será, certamente, delicioso. Experimentem. 😍😋</blockquote><figcaption>Bárbara L. · 5 estrelas no Google</figcaption></figure><figure class="dep"><blockquote>Comida maravilhosa, funcionários amigáveis e serviço muito bom! Sem espera para mesas e a comida chegou rápido!</blockquote><figcaption>Beatriz P. · 5 estrelas no Google</figcaption></figure><figure class="dep"><blockquote>Gente que lugar incrível, a comida deliciosa, arroz com feijão muuitoo saboroso, bem servido e atendimento impecável!<br>O Fernando nos atendeu e nos sentimos muito bem recebidas. Voltaremos com mais amigas com certeza.</blockquote><figcaption>Andressa A. · 5 estrelas no Google</figcaption></figure></div></section>
+<section class="ped"><div class="wrap"><p class="eyebrow" style="color:var(--parede)">Monte o seu pedido</p><h2>Diga o que vai hoje</h2><p class="lead">Marque o que quer. A mensagem se escreve sozinha.</p>
+<form data-pedido="5548991290222" data-oi="Oi, Da Praça! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="cheesecake de frutas vermelhas">Cheesecake de frutas vermelhas</label><label><input type="checkbox" value="prato executivo" checked>Prato executivo</label><label><input type="checkbox" value="cappuccino">Cappuccino</label><label><input type="checkbox" value="pão de queijo">Pão de queijo</label><label><input type="checkbox" value="bolo da vitrine">Bolo da vitrine</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Da Praça! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt bt2" href="https://wa.me/5548991290222" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="wrap"><p class="eyebrow" style="color:var(--parede)">Dúvidas</p><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site e envie pelo WhatsApp (48) 99129-0222. A mensagem já vai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores são passados na conversa do WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Segunda a sexta das 8h30 às 21h, sábado das 8h30 às 19h e domingo das 9h às 17h.</p></details>
+<details><summary>Onde fica?</summary><p>R. Felipe Schmidt, 14, Centro, Florianópolis, SC. Tem mesas na calçada.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Abre aos domingos?</summary><p>Abre, das 9h às 17h.</p></details></div></section>
+<section class="fim"><div class="wrap"><p class="eyebrow">Venha tomar um café</p><h2>Horário e endereço</h2><ul><li><span>Segunda a sexta</span><b>08:30 – 21:00</b></li><li><span>Sábado</span><b>08:30 – 19:00</b></li><li><span>Domingo</span><b>09:00 – 17:00</b></li></ul><address>R. Felipe Schmidt, 14<br>Centro · Florianópolis · SC<br>(48) 99129-0222</address>
+<a data-btn class="bt" href="https://wa.me/5548991290222?text=Oi%2C%20Da%20Pra%C3%A7a%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Falar no WhatsApp</a></div></section>
+<footer>Da Praça · R. Felipe Schmidt, 14 · Florianópolis</footer>
+<a data-btn class="bt fixo" id="fx" href="https://wa.me/5548991290222?text=Oi%2C%20Da%20Pra%C3%A7a%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
